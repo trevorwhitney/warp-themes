@@ -1,7 +1,7 @@
 # Accent color for UI elements
 accent: "#a6b0a0"
 # Terminal background color
-background: "#fff9e8"
+background: "#f3ead3"
 # Whether the theme is lighter or darker.
 details: lighter
 # The foreground color.
